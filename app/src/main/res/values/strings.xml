@@ -1,3 +1,4 @@
 <resources>
     <string name="app_name">CHARLIE</string>
+    <string name="accessibility_service_description">Charlie usa este servicio de accesibilidad para leer la pantalla y ejecutar acciones como abrir apps, escribir mensajes y controlar el dispositivo por comandos de voz.</string>
 </resources>
