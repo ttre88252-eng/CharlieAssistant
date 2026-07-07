@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Charlie</string>
+    <string name="accessibility_service_description">Permite a Charlie ver la pantalla, tocar botones y navegar por otras apps en tu nombre.</string>
+</resources>
