@@ -109,9 +109,8 @@ class CommandDispatcher(private val context: Context, private val voiceEngine: V
         val now = DateFormat.format("HH:mm", Date()).toString()
         voiceEngine.speak(reply(lang, "Son las $now", "It's $now"), lang)
     }
-
     private fun readNotifications(lang: String) {
-        val notifications: List<StatusBarNotification> = CharlieNotificationListener.activeNotifications
+        val notifications: List<StatusBarNotification> = CharlieNotificationListener.cachedNotifications
         if (notifications.isEmpty()) {
             voiceEngine.speak(reply(lang, "No tienes notificaciones nuevas", "You have no new notifications"), lang)
             return
