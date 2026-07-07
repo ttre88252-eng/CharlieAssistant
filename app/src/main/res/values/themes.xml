@@ -1,3 +1,8 @@
 <resources>
-    <style name="Theme.Charlie" parent="android:Theme.Material.Light.NoActionBar" />
+    <style name="Theme.Charlie" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">#030608</item>
+        <item name="android:navigationBarColor">#030608</item>
+        <item name="android:windowBackground">#030608</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
 </resources>
